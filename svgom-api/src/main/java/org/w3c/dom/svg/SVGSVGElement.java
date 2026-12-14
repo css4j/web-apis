@@ -38,6 +38,26 @@ public interface SVGSVGElement extends SVGElement, SVGTests, SVGLangSpace, SVGEx
 
 	void setContentStyleType(String contentStyleType) throws DOMException;
 
+	/**
+	 * The position and size of the viewport (implicit or explicit) that corresponds
+	 * to this {@code svg} element.
+	 * 
+	 * <p>
+	 * When the user agent is actually rendering the content, then the position and
+	 * size values represent the actual values when rendering. The position and size
+	 * values are unitless values in the coordinate system of the parent element. If
+	 * no parent element exists (i.e., {@code svg} element represents the root of
+	 * the document tree), if this SVG document is embedded as part of another
+	 * document (e.g., via the HTML {@code object} element), then the position and
+	 * size are unitless values in the coordinate system of the parent document. (If
+	 * the parent uses CSS or XSL layout, then unitless values represent pixel units
+	 * for the current CSS or XSL viewport, as described in the CSS2 specification.)
+	 * If the parent element does not have a coordinate system, then the user agent
+	 * should provide reasonable default values for this attribute.
+	 * </p>
+	 * 
+	 * @return the position and size of the viewport.
+	 */
 	SVGRect getViewport();
 
 	@Deprecated
